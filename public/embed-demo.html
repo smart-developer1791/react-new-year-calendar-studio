@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Year Calendar — Embed demo</title>
+  <link rel="icon" href="./calendar.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101c21; color: #f3eddd }
+    * { box-sizing: border-box }
+    body { margin: 0 }
+    .content { width: min(1050px, calc(100% - 24px)); margin: 0 auto; padding: 18px 0 34px }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px }
+    h1 { font-size: clamp(16px, 3.5vw, 22px); margin: 0; font-weight: 650 }
+    header a { color: #edd2a6; font-size: 13px; white-space: nowrap; text-underline-offset: 4px }
+    p { margin: 0 0 14px; color: #c4d2cc; font-size: 14px; line-height: 1.55 }
+  </style>
+</head>
+<body>
+  <main class="content">
+    <header><h1>Calendar embed</h1><a href="./">Open studio</a></header>
+    <p>This calendar follows the current date. Use the studio to try a door on a different day.</p>
+    <div id="winter-calendar"></div>
+  </main>
+  <script defer src="./new-year-calendar.js" data-target="#winter-calendar"></script>
+</body>
+</html>
